@@ -1,16 +1,24 @@
 ## First Launch 
 
-Make sure you have installed
+### Make sure you have installed
+
+***
+
 1. .NET Core SDK
 2. Node.js 
 3. npm 
 4. Angular CLI 
 
 Lets check it all 
-`dotnet --version #.NET Core`
-`node --version   #Node.js`
-`npm --version    #npm`
-`ng --version     #Angular CLI`
+
+> dotnet --version    
+> node --version  
+> npm --version   
+> ng --version    
+
+### Build and launch
+
+***
 
 1. Build the .net core project 
 `C:\_git\ListOfTours\ListOfTours>dotnet build` 
